@@ -1,4 +1,3 @@
-## TODO list
 * Comparison of 1 ROC curve (against the diagonal)
 * Power tests:
     * for 1 ROC curve with var() and cov() for the given ROC, instead of passing to power.roc.test.numeric.
