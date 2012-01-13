@@ -2,7 +2,7 @@
 * Power tests:
     * for 1 ROC curve with var() and cov() for the given ROC, instead of passing to power.roc.test.numeric.
     * for 2 unpaired ROC curves
-* Confidence intervals for all coords return values (especially ppv, npv)
+* Confidence intervals for all coords return values (especially ppv, npv, and the threshold at given sp/se)
 * Implement 'mean' function to average ROC curves (Fawcett, section 8, algos 3 & 4)
 * pAUC with DeLong
 * sd function
