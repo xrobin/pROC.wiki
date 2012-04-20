@@ -4,11 +4,11 @@ This is not a bug! Instead, it stems from a limitation in most statistical tools
 
 R doesn't have this limitation, so it is more logical to use the first version: decreasing specificity. It saves you a few subtractions. If you were using pROC in S+, you would have the other version. 
 
-If you really wish to have the "old-style" 1-Specificity from 0 to 1 you can use the 'legacy.axis' argument to the plot function. See ?plot.roc for more details.
+If you really wish to have the "old-style" 1-Specificity from 0 to 1 you can use the `legacy.axis` argument to the plot function. See `?plot.roc` for more details.
 
 ## Can I create a ROC curve with two predictors? Can I adjust fixed / random effects in pROC?
 
-No you can't. You need to use a modeling function (such as 'glm') or package (such as [lme4](http://cran.r-project.org/web/packages/lme4/)), fit and check the model, and then use the 'predict' function to get predictions that can be passed to pROC (as the 'predictor' argument).
+No you can't. You need to use a modeling function (such as `glm`) or package (such as [lme4](http://cran.r-project.org/web/packages/lme4/)); fit and check the model, then use the 'predict' function to get predictions that can be passed to pROC (as the `predictor` argument).
 
 ## My dataset is huge. Can I use pROC?
 
