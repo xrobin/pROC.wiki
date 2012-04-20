@@ -6,6 +6,6 @@ R doesn't have this limitation, so it is more logical to use the first version: 
 
 If you really wish to have the "old-style" 1-Specificity from 0 to 1 you can use the 'legacy.axis' argument to the plot function. See ?plot.roc for more details.
 
-## Can I adjust fixed / random effects in pROC?
+## Can I create a ROC curve with two predictors? Can I adjust fixed / random effects in pROC?
 
-No you can't. You need to use a modeling package (such as [lme4](http://cran.r-project.org/web/packages/lme4/)), fit and check the model, and then use the 'predict' function to get predictions that can be passed to pROC (as the 'predictor' argument).
+No you can't. You need to use a modeling function (such as 'glm') or package (such as [lme4](http://cran.r-project.org/web/packages/lme4/)), fit and check the model, and then use the 'predict' function to get predictions that can be passed to pROC (as the 'predictor' argument).
