@@ -5,6 +5,7 @@
 * Confidence intervals for all coords return values (especially ppv, npv, and the threshold at given sp/se)
 
 ## Small-scale project for the short- to medium-term
+* Input: grouped data (table)
 * Comparison of 1 ROC curve (against the diagonal)
 * Implement 'mean' function to average ROC curves (Fawcett, section 8, algos 3 & 4)
 * pAUC with DeLong
