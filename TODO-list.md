@@ -13,6 +13,7 @@
 * update.roc function to modify a parameter (response, predictor, formula, … ?) of a roc curve
 * X plot (sensitivity and specificity as a function of the threshold)
 * [Matthews correlation coefficient](http://en.wikipedia.org/wiki/Matthews_correlation_coefficient) in coords.
+* Confidence interval of the best threshold (not of its SE/SP)
 
 ## Large-scale project for the long term:
 * Multiclass ROC curve:
