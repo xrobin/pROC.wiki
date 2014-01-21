@@ -16,11 +16,17 @@ Not directly, but you can! You need to use a modeling function (such as `glm()`)
 
 ## My dataset is huge. Can I use pROC?
 
-It depends. The initial call to the `roc()` function has a complexity of O(n²). More precisely of O(n**t*), where *t* is the number of thresholds that can be measured in your data. So if your predictor can take only a few possible values, you should be able to build ROC curves with n > 1,000,000 observations in a few seconds. If your data is continuous or nearly continuous, however, as little as n = 10,000 will already take a few seconds to compute.
+A large effort has been made to render pROC more efficient with large ROC curves. An algorithm with complexity of O(n) has been rolled out with pROC 1.6 and can be used with `algorithm=2` argument to `roc`
 
-A new version is currently being tested (and available from GitHub) that has a complexity of O(n). It is able to handle much bigger datasets (n > 100,000 in a few seconds). There is no time gain anymore for dataset with a small *t*.
+    system.time(roc(round(runif(1E6)), rnorm(1E6), algorithm=2))
 
-DeLong's implementation in pROC (in `ci.auc()`, `roc.test()`, `cov()` and `var()`) has a large memory footprint and O(#controls * #cases). If you want to run one of these functions with 10,000 observations or more, consider the use of bootstrap instead.
+This only takes about 20 seconds on my laptop machine. The DeLong test has also been made more efficient and the memory footprint was removed.
+
+If your dataset is much larger, it might help to use the old algorithm that goes in O(n**t*), where *t* is the number of thresholds that can be measured in your data. You can reduce the number of thresholds by rounding your predictor so that if you keep about a 1000 unique predictor values you still get a good approximation of your ROC curve. Use `algorithm=3` for a faster C++ implementation with [Rcpp](`algorithm=3`).
+
+    system.time(roc(round(runif(1E6)), round(rnorm(1E6), digits=1), algorithm=3))
+
+You can play around with `algorithm=0` that runs a [microbenchmark](http://cran.r-project.org/web/packages/microbenchmark/) and chooses the fastest algorithm for your data.
 
 ## Can I compute the confidence interval of the best threshold of the curve (not its SE/SP)?
 
