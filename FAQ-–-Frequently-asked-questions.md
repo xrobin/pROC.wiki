@@ -21,3 +21,14 @@ It depends. The initial call to the `roc()` function has a complexity of O(n²).
 A new version is currently being tested (and available from GitHub) that has a complexity of O(n). It is able to handle much bigger datasets (n > 100,000 in a few seconds). There is no time gain anymore for dataset with a small *t*.
 
 DeLong's implementation in pROC (in `ci.auc()`, `roc.test()`, `cov()` and `var()`) has a large memory footprint and O(#controls * #cases). If you want to run one of these functions with 10,000 observations or more, consider the use of bootstrap instead.
+
+## Can I compute the confidence interval of the best threshold of the curve (not its SE/SP)?
+
+Yes you can since pROC 1.6 and its `ci.coords` function. For instance:
+
+    > ci.coords(aSAH$outcome, aSAH$s100b, x="best", input = "threshold", ret="threshold")
+    95% CI (2000 stratified bootstrap replicates):
+               2.5%   50%  97.5%
+    threshold 0.115 0.205 0.4854
+
+There is 95% chance that the optimal threshold lies between 0.115 and 0.4854.
