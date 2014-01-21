@@ -1,9 +1,3 @@
-## Implementation in progress (in the GitHub version or in a branch):
-* Power tests:
-    * for 1 ROC curve with var() and cov() for the given ROC, instead of passing to power.roc.test.numeric.
-    * for 2 unpaired ROC curves
-* Confidence intervals for all coords return values (especially ppv, npv, and the threshold at given sp/se)
-
 ## Small-scale project for the short- to medium-term
 * Input: grouped data (table)
 * Comparison of 1 ROC curve (against the diagonal)
