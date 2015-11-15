@@ -1,10 +1,12 @@
-## The X axis should be "1-Specificity" instead of "Specificity"
+## The X axis should be "1-Specificity" instead of "Specificity"!
 
-This is not a bug! Instead, it stems from a limitation in most statistical tools that prevent plotting specificity from 1 to 0. So instead, they plot 1-specificity from 0 to 1. Which is exactly the same thing. It is just about the labeling of the axis.
+This is not a bug! 
 
-R doesn't have this limitation, so it is more logical to use the first version: decreasing specificity. It saves you a few subtractions. If you were using pROC in S+, you would have the other version. 
+Most statistical tools cannot plot specificity from 1 to 0, so instead they plot 1-specificity from 0 to 1. This results in exactly the same plot, just with a different labelling of the axis.
 
-If you really wish to have the "old-style" 1-Specificity from 0 to 1 you can use the `legacy.axis` argument to the plot function. See `?plot.roc` for more details.
+R doesn't have this limitation, and `pROC` plots specificity from 1 to 0, saving you from doing a few subtractions when you look at the plot. If you are using pROC in S+, you only have the choice to plot 1-specificity. 
+
+If you are concerned that your reviewers will be confused and really wish to have the "old-style" 1-Specificity from 0 to 1, or if you plan to change the axis label to "False Positive Rate", you can use the `legacy.axis` argument to the plot function. See `?plot.roc` for more details.
 
 ## I have a GLM/SVM/PLS/Whatever model, how can I analyze it with pROC?
 
