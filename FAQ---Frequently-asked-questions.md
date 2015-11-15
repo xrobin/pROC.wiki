@@ -6,7 +6,7 @@ Most statistical tools cannot plot specificity from 1 to 0, so instead they plot
 
 R doesn't have this limitation, and `pROC` plots specificity from 1 to 0, saving you from doing a few subtractions when you look at the plot. If you are using pROC in S+, you only have the choice to plot 1-specificity. 
 
-If you are concerned that your reviewers will be confused and really wish to have the "old-style" 1-Specificity from 0 to 1, or if you plan to change the axis label to "False Positive Rate", you can use the `legacy.axis` argument to the plot function. See `?plot.roc` for more details.
+If you are concerned that your reviewers will be confused and really wish to have the "old-style" 1-Specificity from 0 to 1, or if you plan to change the axis label to "False Positive Rate" (which is really 1-specificity), you can use the `legacy.axis` argument to the plot function. See `?plot.roc` for more details.
 
 ## I have a GLM/SVM/PLS/Whatever model, how can I analyze it with pROC?
 
