@@ -78,7 +78,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>AUC</td>
 				  <td>auc</td>
@@ -88,7 +87,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>spatstat</td>
 				  <td>auc</td>
@@ -98,7 +96,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>PK</td>
 				  <td>auc</td>
@@ -108,7 +105,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>aucm</td>
 				  <td>auc</td>
@@ -118,7 +114,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>SDMTools</td>
 				  <td>auc</td>
@@ -128,7 +123,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>StatMeasures</td>
 				  <td>auc</td>
@@ -138,7 +132,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>precrec</td>
 				  <td>auc</td>
@@ -148,7 +141,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>flux</td>
 				  <td>auc</td>
@@ -158,7 +150,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>grpreg</td>
 				  <td>auc</td>
@@ -168,7 +159,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>ncvreg</td>
 				  <td>auc</td>
@@ -178,7 +168,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>enrichvs</td>
 				  <td>auc</td>
@@ -188,7 +177,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>FFTrees</td>
 				  <td>auc</td>
@@ -198,7 +186,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>radiant.model</td>
 				  <td>auc</td>
@@ -208,7 +195,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>Metrics</td>
 				  <td>auc</td>
@@ -218,7 +204,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>MXM</td>
 				  <td>auc</td>
@@ -228,7 +213,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>MESS</td>
 				  <td>auc</td>
@@ -238,7 +222,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>kulife</td>
 				  <td>auc</td>
@@ -248,7 +231,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>asbio</td>
 				  <td>auc</td>
@@ -258,7 +240,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>ModelMetrics</td>
 				  <td>auc</td>
@@ -268,7 +249,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 	</tbody>
 </table>
 
@@ -284,7 +264,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 		</tr>
 	</thead>
 	<tbody>
-		
 				<tr>
 				  <td>analogue</td>
 				  <td>roc</td>
@@ -294,7 +273,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>MAMSE</td>
 				  <td>roc</td>
@@ -304,7 +282,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>spatstat</td>
 				  <td>roc</td>
@@ -314,7 +291,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>AUC</td>
 				  <td>roc</td>
@@ -324,7 +300,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>sdm</td>
 				  <td>roc</td>
@@ -334,7 +309,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>NEArender</td>
 				  <td>roc</td>
@@ -344,7 +318,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>fmsb</td>
 				  <td>roc</td>
@@ -354,7 +327,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>epiDisplay</td>
 				  <td>roc</td>
@@ -364,7 +336,6 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 				<tr>
 				  <td>aucm</td>
 				  <td>roc</td>
@@ -374,6 +345,5 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 					</a>
 				  </td>
 				</tr>
-			
 	</tbody>
 </table>
