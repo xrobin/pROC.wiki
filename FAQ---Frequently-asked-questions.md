@@ -54,296 +54,163 @@ If that happens, you should unload the package by typing `detach("package:AUC")`
 
     pROC::auc(pROC::roc(aSAH$outcome, aSAH$ndka))
 
-Here is a list of packages providing `roc` and `auc` functions, possibly conflicting with pROC:
+Here is a list of packages providing `roc` and `auc` functions, possibly conflicting with pROC.
 
-    library(sos)
-    auc.search = findFn("auc") 
-    auc.search[auc.search$Function == "auc", c("Package", "Function", "Description", "Link")]
-
-<table class='sortable'>
-	<thead>
-		<tr>
-		  <th>Package</th>
-		  <th>Function</th>
-		  <th>Description and Link</th>
-		</tr>
-	</thead>
-	<tbody>
-				<tr>
-				  <td>PresenceAbsence</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/PresenceAbsence/html/auc.html" target="_blank">
-						Area Under the Curve
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>AUC</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/AUC/html/auc.html" target="_blank">
-						Compute the area under the curve of a given performance...
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>spatstat</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/spatstat/html/auc.html" target="_blank">
-						Area Under ROC Curve
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>PK</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/PK/html/auc.html" target="_blank">
-						Estimation of confidence intervals for the area under the...
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>aucm</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/aucm/html/auc.html" target="_blank">
-						AUC
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>SDMTools</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/SDMTools/html/auc.html" target="_blank">
-						Area Under the Curve of the Reciever Operating Curve
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>StatMeasures</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/StatMeasures/html/auc.html" target="_blank">
-						Area under curve of predicted binary response
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>precrec</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/precrec/html/auc.html" target="_blank">
-						Retrieve a data frame of AUC scores
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>flux</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/flux/html/auc.html" target="_blank">
-						Calculate the area under a line&#40;curve&#41;.
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>grpreg</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/grpreg/html/auc.html" target="_blank">
-						Calculates AUC for cv.grpsurv objects
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>ncvreg</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/ncvreg/html/auc.html" target="_blank">
-						Calculates AUC for cv.ncvsurv objects
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>enrichvs</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/enrichvs/html/auc.html" target="_blank">
-						Function to calculate the Area Under the ROC Curve &#40;AUC&#41;
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>FFTrees</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/FFTrees/html/auc.html" target="_blank">
-						Calculates AUC &#40;Area under the Curve&#41; using trapezoidal...
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>radiant.model</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/radiant.model/html/auc.html" target="_blank">
-						Area Under the Curve &#40;AUC&#41;
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>Metrics</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/Metrics/html/auc.html" target="_blank">
-						Compute the area under the ROC &#40;AUC&#41;
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>MXM</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/MXM/html/auc.html" target="_blank">
-						ROC and area under the curve
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>MESS</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/MESS/html/auc.html" target="_blank">
-						Compute the area under the curve for two vectors.
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>kulife</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/kulife/html/auc.html" target="_blank">
-						Compute the area under the curve for two vectors.
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>asbio</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/asbio/html/auc.html" target="_blank">
-						Area under a reciever operating characterisitic &#40;ROC&#41; curve
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>ModelMetrics</td>
-				  <td>auc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/ModelMetrics/html/auc.html" target="_blank">
-						Area Under the Curve
-					</a>
-				  </td>
-				</tr>
-	</tbody>
+<table class='sortable' style='border-collapse: collapse; margin-top: 1em; margin-bottom: 1em;' >
+<thead>
+<tr>
+<th style='border-bottom: 1px solid grey; border-top: 2px solid grey; text-align: center;'>Package</th>
+<th style='border-bottom: 1px solid grey; border-top: 2px solid grey; text-align: center;'>roc</th>
+<th style='border-bottom: 1px solid grey; border-top: 2px solid grey; text-align: center;'>auc</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style='text-align: center;'>analogue</td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/analogue/html/roc.html">Generic</a></td>
+<td style='text-align: center;'></td>
+</tr>
+<tr>
+<td style='text-align: center;'>asbio</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/asbio/html/auc.html">Not Generic</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>AUC</td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/AUC/html/roc.html">Not Generic</a></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/AUC/html/auc.html">Not Generic</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>aucm</td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/aucm/html/roc.html">NA</a></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/aucm/html/auc.html">NA</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>cutpointr</td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/cutpointr/html/roc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
+</tr>
+<tr>
+<td style='text-align: center;'>enrichvs</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/enrichvs/html/auc.html">Not Generic</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>epiDisplay</td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/epiDisplay/html/roc.html">NA</a></td>
+<td style='text-align: center;'></td>
+</tr>
+<tr>
+<td style='text-align: center;'>esvis</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/esvis/html/auc.html">Not Generic</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>FFTrees</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/FFTrees/html/auc.html">Not Generic</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>flux</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/flux/html/auc.html">Not Generic</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>fmsb</td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/fmsb/html/roc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
+</tr>
+<tr>
+<td style='text-align: center;'>grpreg</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/grpreg/html/auc.html">NA</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>hutils</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/hutils/html/auc.html">Not Generic</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>kulife</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/kulife/html/auc.html">Not Generic</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>longROC</td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/longROC/html/roc.html">Not Generic</a></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/longROC/html/auc.html">Not Generic</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>MAMSE</td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/MAMSE/html/roc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
+</tr>
+<tr>
+<td style='text-align: center;'>MESS</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/MESS/html/auc.html">Not Generic</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>Metrics</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/Metrics/html/auc.html">Not Generic</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>MXM</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/MXM/html/auc.html">Not Generic</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>ncvreg</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/ncvreg/html/auc.html">NA</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>NEArender</td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/NEArender/html/roc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
+</tr>
+<tr>
+<td style='text-align: center;'>PK</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/PK/html/auc.html">Not Generic</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>precrec</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/precrec/html/auc.html">Generic</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>PresenceAbsence</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/PresenceAbsence/html/auc.html">Not Generic</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>radiant.model</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/radiant.model/html/auc.html">Not Generic</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>sdm</td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/sdm/html/roc.html">Generic</a></td>
+<td style='text-align: center;'></td>
+</tr>
+<tr>
+<td style='text-align: center;'>SDMTools</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/SDMTools/html/auc.html">Not Generic</a></td>
+</tr>
+<tr>
+<td style='text-align: center;'>spatstat</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/spatstat/html/auc.html">Generic</a></td>
+</tr>
+<tr>
+<td style='border-bottom: 2px solid grey; text-align: center;'>StatMeasures</td>
+<td style='border-bottom: 2px solid grey; text-align: center;'></td>
+<td style='border-bottom: 2px solid grey; text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/StatMeasures/html/auc.html">Not Generic</a></td>
+</tr>
+</tbody>
 </table>
 
-    roc.search = findFn("roc") 
-    roc.search[roc.search$Function == "roc", c("Package", "Function", "Description", "Link")]
-
-<table class='sortable'>
-	<thead>
-		<tr>
-		  <th>Package</th>
-		  <th>Function</th>
-		  <th>Description and Link</th>
-		</tr>
-	</thead>
-	<tbody>
-				<tr>
-				  <td>analogue</td>
-				  <td>roc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/analogue/html/roc.html" target="_blank">
-						ROC curve analysis
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>MAMSE</td>
-				  <td>roc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/MAMSE/html/roc.html" target="_blank">
-						Receiver Operating Characteristic &#40;ROC&#41; Curves
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>spatstat</td>
-				  <td>roc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/spatstat/html/roc.html" target="_blank">
-						Receiver Operating Characteristic
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>AUC</td>
-				  <td>roc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/AUC/html/roc.html" target="_blank">
-						Compute the receiver operating characteristic &#40;ROC&#41; curve.
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>sdm</td>
-				  <td>roc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/sdm/html/roc.html" target="_blank">
-						plot ROC curves
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>NEArender</td>
-				  <td>roc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/NEArender/html/roc.html" target="_blank">
-						ROC for NEA benchmarks
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>fmsb</td>
-				  <td>roc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/fmsb/html/roc.html" target="_blank">
-						Calculate Receiver Operating Characteristic &#40;ROC&#41; curve
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>epiDisplay</td>
-				  <td>roc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/epiDisplay/html/roc.html" target="_blank">
-						ROC curve
-					</a>
-				  </td>
-				</tr>
-				<tr>
-				  <td>aucm</td>
-				  <td>roc</td>
-				  <td class="link">
-				  	<a href="http://finzi.psych.upenn.edu/R/library/aucm/html/roc.html" target="_blank">
-						ROC and AUC
-					</a>
-				  </td>
-				</tr>
-	</tbody>
-</table>
+To get an updated list, run `inst/extra/sos_clashes.R`. It may be needed to start R with `export R_MAX_NUM_DLLS=1000` to be able to run the script.
