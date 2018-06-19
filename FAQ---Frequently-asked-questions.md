@@ -54,7 +54,7 @@ If that happens, you should unload the package by typing `detach("package:AUC")`
 
     pROC::auc(pROC::roc(aSAH$outcome, aSAH$ndka))
 
-Here is a list of packages providing `roc` and `auc` functions, possibly conflicting with pROC.
+Here is a list of packages providing `roc`, `auc` and `ci` functions which will hide pROC's functions if the package is loaded after pROC:
 
 <table class='sortable' style='border-collapse: collapse; margin-top: 1em; margin-bottom: 1em;' >
 <thead>
@@ -62,6 +62,7 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 <th style='border-bottom: 1px solid grey; border-top: 2px solid grey; text-align: center;'>Package</th>
 <th style='border-bottom: 1px solid grey; border-top: 2px solid grey; text-align: center;'>roc</th>
 <th style='border-bottom: 1px solid grey; border-top: 2px solid grey; text-align: center;'>auc</th>
+<th style='border-bottom: 1px solid grey; border-top: 2px solid grey; text-align: center;'>ci</th>
 </tr>
 </thead>
 <tbody>
@@ -69,146 +70,199 @@ Here is a list of packages providing `roc` and `auc` functions, possibly conflic
 <td style='text-align: center;'>analogue</td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/analogue/html/roc.html">Generic</a></td>
 <td style='text-align: center;'></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>asbio</td>
 <td style='text-align: center;'></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/asbio/html/auc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>AUC</td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/AUC/html/roc.html">Not Generic</a></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/AUC/html/auc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>aucm</td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/aucm/html/roc.html">NA</a></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/aucm/html/auc.html">NA</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>cutpointr</td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/cutpointr/html/roc.html">Not Generic</a></td>
 <td style='text-align: center;'></td>
+<td style='text-align: center;'></td>
+</tr>
+<tr>
+<td style='text-align: center;'>distillery</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/distillery/html/ci.html">Generic</a></td>
 </tr>
 <tr>
 <td style='text-align: center;'>enrichvs</td>
 <td style='text-align: center;'></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/enrichvs/html/auc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>epiDisplay</td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/epiDisplay/html/roc.html">NA</a></td>
 <td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/epiDisplay/html/ci.html">Generic</a></td>
 </tr>
 <tr>
 <td style='text-align: center;'>esvis</td>
 <td style='text-align: center;'></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/esvis/html/auc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>FFTrees</td>
 <td style='text-align: center;'></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/FFTrees/html/auc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>flux</td>
 <td style='text-align: center;'></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/flux/html/auc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>fmsb</td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/fmsb/html/roc.html">Not Generic</a></td>
 <td style='text-align: center;'></td>
+<td style='text-align: center;'></td>
+</tr>
+<tr>
+<td style='text-align: center;'>gmodels</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/gmodels/html/ci.html">Generic</a></td>
 </tr>
 <tr>
 <td style='text-align: center;'>grpreg</td>
 <td style='text-align: center;'></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/grpreg/html/auc.html">NA</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>hutils</td>
 <td style='text-align: center;'></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/hutils/html/auc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>kulife</td>
 <td style='text-align: center;'></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/kulife/html/auc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>longROC</td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/longROC/html/roc.html">Not Generic</a></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/longROC/html/auc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>MAMSE</td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/MAMSE/html/roc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
 <td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>MESS</td>
 <td style='text-align: center;'></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/MESS/html/auc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>Metrics</td>
 <td style='text-align: center;'></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/Metrics/html/auc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>MXM</td>
 <td style='text-align: center;'></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/MXM/html/auc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>ncvreg</td>
 <td style='text-align: center;'></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/ncvreg/html/auc.html">NA</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>NEArender</td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/NEArender/html/roc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
 <td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>PK</td>
 <td style='text-align: center;'></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/PK/html/auc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>precrec</td>
 <td style='text-align: center;'></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/precrec/html/auc.html">Generic</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>PresenceAbsence</td>
 <td style='text-align: center;'></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/PresenceAbsence/html/auc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>radiant.model</td>
 <td style='text-align: center;'></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/radiant.model/html/auc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
+</tr>
+<tr>
+<td style='text-align: center;'>RMediation</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/RMediation/html/ci.html">Not Generic</a></td>
 </tr>
 <tr>
 <td style='text-align: center;'>sdm</td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/sdm/html/roc.html">Generic</a></td>
+<td style='text-align: center;'></td>
 <td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>SDMTools</td>
 <td style='text-align: center;'></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/SDMTools/html/auc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
 <td style='text-align: center;'>spatstat</td>
 <td style='text-align: center;'></td>
 <td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/spatstat/html/auc.html">Generic</a></td>
+<td style='text-align: center;'></td>
 </tr>
 <tr>
-<td style='border-bottom: 2px solid grey; text-align: center;'>StatMeasures</td>
+<td style='text-align: center;'>StatMeasures</td>
+<td style='text-align: center;'></td>
+<td style='text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/StatMeasures/html/auc.html">Not Generic</a></td>
+<td style='text-align: center;'></td>
+</tr>
+<tr>
+<td style='border-bottom: 2px solid grey; text-align: center;'>survMisc</td>
 <td style='border-bottom: 2px solid grey; text-align: center;'></td>
-<td style='border-bottom: 2px solid grey; text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/StatMeasures/html/auc.html">Not Generic</a></td>
+<td style='border-bottom: 2px solid grey; text-align: center;'></td>
+<td style='border-bottom: 2px solid grey; text-align: center;'><a href="http://finzi.psych.upenn.edu/R/library/survMisc/html/ci.html">Generic</a></td>
 </tr>
 </tbody>
 </table>
