@@ -8,9 +8,11 @@ R doesn't have this limitation, and `pROC` plots specificity from 1 to 0, saving
 
 If you are concerned that your reviewers will be confused and really wish to have the "old-style" 1-Specificity from 0 to 1, or if you plan to change the axis label to "False Positive Rate" (which is really 1-specificity), you can use the `legacy.axis` argument to the plot function. See `?plot.roc` for more details.
 
-## I have a GLM/SVM/PLS/Whatever model, how can I analyze it with pROC?
+## I have a GLM/SVM/PLS/<INSERT YOUR FAVORITE MODEL HERE> model, how can I analyze it with pROC?
 
 You need to use the `predict()` function to get predictions that can be passed to pROC (as the `predictor` argument).
+
+Specifically you need to get a single vector of numeric predictions. In some cases you may have to add pass ` type="probabilities"` or something similar to the `predict` function (to get probabilities instead of the binary response), sometimes you may to have select one of the column of the returned matrix (if `predict` returns a matrix of class probabilities). Read the documentation of the package you're using and look at your results to find out what to do exactly.
 
 ## Can I create a ROC curve with two predictors? Can I adjust fixed / random effects in pROC?
 
