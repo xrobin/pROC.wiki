@@ -18,6 +18,14 @@ Specifically you need to get a single vector of numeric predictions. In some cas
 
 Not directly, but you can! You need to use a modeling function (such as `glm()`) or package (such as [lme4](http://cran.r-project.org/web/packages/lme4/)); fit and check the model, then use the `predict()` function to get predictions that can be passed to pROC (as the `predictor` argument).
 
+## When I resample or randomize my dataset I get an biased AUC > 0.5. How come?
+
+This is because pROC tries to auto-detect the direction of the decision due to the default value of `direction="auto"`. The decision is based on the median of the groups instead of the AUC directly, so you the effect may not be 1:1, but you should expect to obtain AUC > 0.5 on average.
+
+Whenever you are resampling with pROC you need to explicitly pass an explicit value to `direction`, either `direction="<"` or `direction=">"`. I also recommend taking a minute to set the `levels` (value of the `response` for controls and cases, respectively) argument explicitly too.
+
+A future version of pROC will be more verbose and print a message when auto-detecting the direction.
+
 ## My dataset is huge. Can I use pROC?
 
 A large effort has been made to render pROC more efficient with large ROC curves. An algorithm with complexity of O(n) has been rolled out with pROC 1.6 and can be used with `algorithm=2` argument to `roc`
