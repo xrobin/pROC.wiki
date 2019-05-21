@@ -15,15 +15,22 @@ Assessment of the usage of `coords` in reverse dependencies. In the context of [
 
 ### bimixt
 
-Doesn't use the coords function
+False positive match, doesn't use pROC's coords.
 
 ### doppelgangR
 
+Uses coords in a "private" vignette `vignettes/manuscript/doppelgangR.Rmd` and a script in `inst/`. Apparently only prints but should be double-checked
+
 ### LEGIT
+
+    best_threshold <- c()
+    best_threshold =  rbind(pROC::coords(roc_curve_n, "best"),best_threshold)
+
+Adds one or more rows. Author should be contacted.
 
 ### netprioR
 
-Uses coords in a "private" vignette `vignettes/manuscript/doppelgangR.Rmd` and a script in `inst/`. Apparently only prints 
+No obvious use, random match in html / javascript.
 
 ### r4lineups
 
@@ -34,17 +41,26 @@ Uses coords in a "private" vignette `vignettes/manuscript/doppelgangR.Rmd` and a
 
 With drop=TRUE, no problem.
 
-
 ### RcmdrPlugin.EZR
+
+Does weird things with results, including resetting thresholds by row (comment says: Change to exact values). Author should be contacted.
 
 ### RcmdrPlugin.ROC
 
+Imports coords but doesn't seem to use it.
+
 ### riskRegression
+
+False positive match, doesn't use pROC's coords.
 
 ### RIVER
 
+No obvious use, random match in html / javascript.
+
 ### SIAMCAT
+
+No obvious use, random match in html / javascript.
 
 ### yardstick
 
-Use in tests and package, passes result through t().
+Use in tests and package, passes result through `t()`.
