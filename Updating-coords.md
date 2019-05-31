@@ -13,26 +13,26 @@ Assessment of the usage of `coords` in reverse dependencies. In the context of [
 	SIAMCAT/SIAMCAT_1.2.1.tar.gz:Binary file (standard input) matches
 	yardstick/yardstick_0.0.3.tar.gz:Binary file (standard input) matches
 
-### bimixt
+### [bimixt](https://cran.r-project.org/web/packages/bimixt/index.html)
 
 False positive match, doesn't use pROC's coords.
 
-### doppelgangR
+### [doppelgangR](https://cran.r-project.org/web/packages/doppelgangR/index.html)
 
 Uses coords in a "private" vignette `vignettes/manuscript/doppelgangR.Rmd` and a script in `inst/`. Apparently only prints but should be double-checked
 
-### LEGIT
+### [LEGIT](https://cran.r-project.org/web/packages/LEGIT/index.html)
 
     best_threshold <- c()
     best_threshold =  rbind(pROC::coords(roc_curve_n, "best"),best_threshold)
 
 Adds one or more rows. Author should be contacted.
 
-### netprioR
+### [netprioR](https://cran.r-project.org/web/packages/netprioR/index.html)
 
 No obvious use, random match in html / javascript.
 
-### r4lineups
+### [r4lineups](https://cran.r-project.org/web/packages/r4lineups/index.html)
 
     hits <-
         as.numeric(coords(rocobj, "all", ret = c("tp")) / nrow(df_confacc))
@@ -41,26 +41,26 @@ No obvious use, random match in html / javascript.
 
 With drop=TRUE, no problem.
 
-### RcmdrPlugin.EZR
+### [RcmdrPlugin.EZR](https://cran.r-project.org/web/packages/RcmdrPlugin.EZR/index.html)
 
 Does weird things with results, including resetting thresholds by row (comment says: Change to exact values). Author should be contacted.
 
-### RcmdrPlugin.ROC
+### [RcmdrPlugin.ROC](https://cran.r-project.org/web/packages/RcmdrPlugin.ROC/index.html)
 
 Imports coords but doesn't seem to use it.
 
-### riskRegression
+### [riskRegression](https://cran.r-project.org/web/packages/riskRegression/index.html)
 
 False positive match, doesn't use pROC's coords.
 
-### RIVER
+### [RIVER](https://cran.r-project.org/web/packages/RIVER/index.html)
 
 No obvious use, random match in html / javascript.
 
-### SIAMCAT
+### [SIAMCAT](https://cran.r-project.org/web/packages/SIAMCAT/index.html)
 
 No obvious use, random match in html / javascript.
 
-### yardstick
+### [yardstick](https://cran.r-project.org/web/packages/yardstick/index.html)
 
 Use in tests and package, passes result through `t()`.
