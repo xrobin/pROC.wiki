@@ -64,3 +64,5 @@ No obvious use, random match in html / javascript.
 ### [yardstick](https://cran.r-project.org/web/packages/yardstick/index.html)
 
 Use in tests and package, passes result through `t()`.
+
+- [ ] pull request: [PR 110](https://github.com/tidymodels/yardstick/pull/110)
