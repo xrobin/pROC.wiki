@@ -26,7 +26,9 @@ Uses coords in a "private" vignette `vignettes/manuscript/doppelgangR.Rmd` and a
     best_threshold <- c()
     best_threshold =  rbind(pROC::coords(roc_curve_n, "best"),best_threshold)
 
-Adds one or more rows. Author should be contacted.
+Adds one or more rows. 
+
+- [ ] Author contacted with patch on 2019-06-02.
 
 ### [netprioR](https://cran.r-project.org/web/packages/netprioR/index.html)
 
