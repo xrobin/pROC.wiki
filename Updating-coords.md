@@ -2,7 +2,9 @@ Assessment of the usage of `coords` in reverse dependencies. In the context of [
 
 	pROC/revdep/checks $ zgrep coords */*.tar.gz
 	bimixt/bimixt_1.0.tar.gz:Binary file (standard input) matches
+	biomod2/biomod2_3.3-7.1.tar.gz:Binary file (standard input) matches
 	doppelgangR/doppelgangR_1.10.1.tar.gz:Binary file (standard input) matches
+	glmSparseNet/glmSparseNet_1.0.0.tar.gz:Binary file (standard input) matches
 	LEGIT/LEGIT_1.2.3.tar.gz:Binary file (standard input) matches
 	netprioR/netprioR_1.8.1.tar.gz:Binary file (standard input) matches
 	r4lineups/r4lineups_0.1.1.tar.gz:Binary file (standard input) matches
@@ -13,13 +15,22 @@ Assessment of the usage of `coords` in reverse dependencies. In the context of [
 	SIAMCAT/SIAMCAT_1.2.1.tar.gz:Binary file (standard input) matches
 	yardstick/yardstick_0.0.3.tar.gz:Binary file (standard input) matches
 
+
 ### [bimixt](https://cran.r-project.org/web/packages/bimixt/index.html)
 
-False positive match, doesn't use pROC's coords.
+- [x] False positive match, doesn't use pROC's coords.
+
+### [biomod2](https://cran.r-project.org/web/packages/biomod2/index.html)
+
+    roc1.out <- pROC::coords(roc1, "best", ret=c("threshold", "sens", "spec"))
 
 ### [doppelgangR](https://cran.r-project.org/web/packages/doppelgangR/index.html)
 
 Uses coords in a "private" vignette `vignettes/manuscript/doppelgangR.Rmd` and a script in `inst/`. Apparently only prints but should be double-checked
+
+### [glmSparseNet](https://cran.r-project.org/web/packages/glmSparseNet/index.html)
+
+- [x] No obvious use, random match in html / javascript.
 
 ### [LEGIT](https://cran.r-project.org/web/packages/LEGIT/index.html)
 
@@ -32,7 +43,7 @@ Adds one or more rows.
 
 ### [netprioR](https://cran.r-project.org/web/packages/netprioR/index.html)
 
-No obvious use, random match in html / javascript.
+- [x] No obvious use, random match in html / javascript.
 
 ### [r4lineups](https://cran.r-project.org/web/packages/r4lineups/index.html)
 
@@ -53,15 +64,15 @@ Imports coords but doesn't seem to use it.
 
 ### [riskRegression](https://cran.r-project.org/web/packages/riskRegression/index.html)
 
-False positive match, doesn't use pROC's coords.
+- [x] False positive match, doesn't use pROC's coords.
 
 ### [RIVER](https://cran.r-project.org/web/packages/RIVER/index.html)
 
-No obvious use, random match in html / javascript.
+- [x] No obvious use, random match in html / javascript.
 
 ### [SIAMCAT](https://cran.r-project.org/web/packages/SIAMCAT/index.html)
 
-No obvious use, random match in html / javascript.
+- [x] No obvious use, random match in html / javascript.
 
 ### [yardstick](https://cran.r-project.org/web/packages/yardstick/index.html)
 
