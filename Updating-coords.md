@@ -20,9 +20,11 @@ Assessment of the usage of `coords` in reverse dependencies. In the context of [
 
 - [x] False positive match, doesn't use pROC's coords.
 
-### [biomod2](https://cran.r-project.org/web/packages/biomod2/index.html)
+### [biomod2](https://cran.r-project.org/web/packages/biomod2/index.html) 3.3-7.1
 
     roc1.out <- pROC::coords(roc1, "best", ret=c("threshold", "sens", "spec"))
+
+- [ ] Author contacted with patch on 2019-06-09.
 
 ### [doppelgangR](https://cran.r-project.org/web/packages/doppelgangR/index.html)
 
