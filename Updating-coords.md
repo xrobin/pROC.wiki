@@ -52,7 +52,9 @@ Adds one or more rows.
     fp <-
         as.numeric(coords(rocobj, "all", ret = "fp") / nrow(df_confacc))
 
-With drop=TRUE, no problem.
+With drop=TRUE, no problem except new warning.
+
+- [ ] Author contacted with patch on 2019-06-09.
 
 ### [RcmdrPlugin.EZR](https://cran.r-project.org/web/packages/RcmdrPlugin.EZR/index.html)
 
