@@ -30,6 +30,8 @@ Assessment of the usage of `coords` in reverse dependencies. In the context of [
 
 Uses coords in a "private" vignette `vignettes/manuscript/doppelgangR.Rmd` and a script in `inst/`. Apparently only prints but should be double-checked
 
+- [ ] pull request: [PR 19](https://github.com/lwaldron/doppelgangR/pull/19)
+
 ### [glmSparseNet](https://cran.r-project.org/web/packages/glmSparseNet/index.html)
 
 - [x] No obvious use, random match in html / javascript.
