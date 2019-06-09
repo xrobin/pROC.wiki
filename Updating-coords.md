@@ -26,7 +26,7 @@ Assessment of the usage of `coords` in reverse dependencies. In the context of [
 
 - [ ] Author contacted with patch on 2019-06-09.
 
-### [doppelgangR](https://cran.r-project.org/web/packages/doppelgangR/index.html)
+### [doppelgangR](https://bioconductor.org/packages/release/bioc/html/doppelgangR.html) 1.12.0 (bioconductor)
 
 Uses coords in a "private" vignette `vignettes/manuscript/doppelgangR.Rmd` and a script in `inst/`. Apparently only prints but should be double-checked
 
