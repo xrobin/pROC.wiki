@@ -32,7 +32,7 @@ Uses coords in a "private" vignette `vignettes/manuscript/doppelgangR.Rmd` and a
 
 - [x] No obvious use, random match in html / javascript.
 
-### [LEGIT](https://cran.r-project.org/web/packages/LEGIT/index.html)
+### [LEGIT](https://cran.r-project.org/web/packages/LEGIT/index.html) 1.2.3
 
     best_threshold <- c()
     best_threshold =  rbind(pROC::coords(roc_curve_n, "best"),best_threshold)
@@ -45,7 +45,7 @@ Adds one or more rows.
 
 - [x] No obvious use, random match in html / javascript.
 
-### [r4lineups](https://cran.r-project.org/web/packages/r4lineups/index.html)
+### [r4lineups](https://cran.r-project.org/web/packages/r4lineups/index.html) 0.1.1
 
     hits <-
         as.numeric(coords(rocobj, "all", ret = c("tp")) / nrow(df_confacc))
@@ -76,7 +76,7 @@ Imports coords but doesn't seem to use it.
 
 - [x] No obvious use, random match in html / javascript.
 
-### [yardstick](https://cran.r-project.org/web/packages/yardstick/index.html)
+### [yardstick](https://cran.r-project.org/web/packages/yardstick/index.html) 0.0.3
 
 Use in tests and package, passes result through `t()`.
 
