@@ -64,9 +64,11 @@ With drop=TRUE, no problem except new warning.
 
 Does weird things with results, including resetting thresholds by row (comment says: Change to exact values). Author should be contacted.
 
+- [ ] Author contacted with patch on 2019-06-10.
+
 ### [RcmdrPlugin.ROC](https://cran.r-project.org/web/packages/RcmdrPlugin.ROC/index.html)
 
-Imports coords but doesn't seem to use it.
+- [x] Imports coords but doesn't ~~seem to~~ use it.
 
 ### [riskRegression](https://cran.r-project.org/web/packages/riskRegression/index.html)
 
