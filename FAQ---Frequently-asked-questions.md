@@ -26,6 +26,10 @@ Whenever you are resampling with pROC you need to explicitly pass an explicit va
 
 A future version of pROC will be more verbose and print a message when auto-detecting the direction.
 
+## Can I test if a single ROC curve is significantly different from 0.5?
+
+This is equivalent to asking whether the median values of mean and controls are significantly different. Therefore you can easily perform a [Wilcoxon Rank Sum Test](https://www.rdocumentation.org/packages/stats/topics/wilcox.test).
+
 ## My dataset is huge. Can I use pROC?
 
 A large effort has been made to render pROC more and more efficient with large ROC curves. An algorithm with complexity of O(n) has been rolled out with pROC 1.6 and improved over time. Improvements to the DeLong test and the `coords` functions have been implemented too.
