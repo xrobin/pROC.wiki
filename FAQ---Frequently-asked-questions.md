@@ -28,17 +28,9 @@ A future version of pROC will be more verbose and print a message when auto-dete
 
 ## My dataset is huge. Can I use pROC?
 
-A large effort has been made to render pROC more efficient with large ROC curves. An algorithm with complexity of O(n) has been rolled out with pROC 1.6 and can be used with `algorithm=2` argument to `roc`
+A large effort has been made to render pROC more and more efficient with large ROC curves. An algorithm with complexity of O(n) has been rolled out with pROC 1.6 and improved over time. Improvements to the DeLong test and the `coords` functions have been implemented too.
 
-    system.time(roc(round(runif(1E6)), rnorm(1E6), algorithm=2))
-
-This only takes about 20 seconds on my laptop machine. The DeLong test has also been made more efficient and the memory footprint was removed.
-
-If your dataset is much larger, it might help to use the old algorithm that goes in O(n**t*), where *t* is the number of thresholds that can be measured in your data. You can reduce the number of thresholds by rounding your predictor so that if you keep about a 1000 unique predictor values you still get a good approximation of your ROC curve. Use `algorithm=3` for a faster C++ implementation with [Rcpp](`algorithm=3`).
-
-    system.time(roc(round(runif(1E6)), round(rnorm(1E6), digits=1), algorithm=3))
-
-You can play around with `algorithm=0` that runs a [microbenchmark](http://cran.r-project.org/web/packages/microbenchmark/) and chooses the fastest algorithm for your data.
+If you feel that a function is abnormally slow, especially in comparison to other packages, feel free to [open a bug report](https://github.com/xrobin/pROC/issues/new?template=Bug_report.md).
 
 ## Can I compute the confidence interval of the best threshold of the curve (not its SE/SP)?
 
