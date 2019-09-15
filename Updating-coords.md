@@ -86,4 +86,4 @@ Does weird things with results, including resetting thresholds by row (comment s
 
 Use in tests and package, passes result through `t()`.
 
-- [ ] pull request: [PR 110](https://github.com/tidymodels/yardstick/pull/110)
+- [x] pull request: [PR 110](https://github.com/tidymodels/yardstick/pull/110)
