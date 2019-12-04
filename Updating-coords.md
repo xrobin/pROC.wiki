@@ -43,7 +43,7 @@ Uses coords in a "private" vignette `vignettes/manuscript/doppelgangR.Rmd` and a
 
 Adds one or more rows. 
 
-- [ ] Author contacted with patch on 2019-06-02.
+- [x] Author contacted with patch on 2019-06-02.
 
 ### [netprioR](https://cran.r-project.org/web/packages/netprioR/index.html)
 
