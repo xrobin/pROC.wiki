@@ -60,6 +60,8 @@ With drop=TRUE, no problem except new warning.
 
 - [ ] Author contacted with patch on 2019-06-09.
 
+- [x] No answer from author but added hack to make tests pass and allow to proceed with CRAN submission.
+
 ### [RcmdrPlugin.EZR](https://cran.r-project.org/web/packages/RcmdrPlugin.EZR/index.html)
 
 Does weird things with results, including resetting thresholds by row (comment says: Change to exact values). Author should be contacted.
