@@ -28,7 +28,7 @@ A future version of pROC will be more verbose and print a message when auto-dete
 
 ## Can I test if a single ROC curve is significantly different from 0.5?
 
-This is equivalent to asking whether the median values of mean and controls are significantly different. Therefore you can easily perform a [Wilcoxon Rank Sum Test](https://www.rdocumentation.org/packages/stats/topics/wilcox.test).
+This is equivalent to asking whether the median values of cases and controls are significantly different. Therefore you can easily perform a [Wilcoxon Rank Sum Test](https://www.rdocumentation.org/packages/stats/topics/wilcox.test).
 
 ## My dataset is huge. Can I use pROC?
 
