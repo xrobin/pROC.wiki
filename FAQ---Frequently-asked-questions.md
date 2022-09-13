@@ -56,7 +56,21 @@ For instance, here are a few messages you may see if you have the `AUC` package 
 >
 > Error in roc(outcome ~ ndka, data = aSAH) : unused argument (data = aSAH)
 
-If that happens, you should unload the package by typing `detach("package:AUC")`. Alternatively you can refer to the pROC version of the function specifically through their namespace:
+If that happens, you should unload the package by typing `detach("package:AUC")`.  To find out where the function is coming from, simply type its name on the R prompt:
+
+    > roc
+    function (predictions, labels)
+    {
+    [function code]
+    }
+    <bytecode: 0x7fdb71d32ed0>
+    <environment: namespace:AUC>
+
+The line at the bottom indicates that the function comes from the AUC package.
+
+In addition, you may have defined a `roc` function yourself. In this case, `rm(roc)` will solve the problem.
+
+Alternatively you can refer to the pROC version of the function specifically through their namespace:
 
     pROC::auc(pROC::roc(aSAH$outcome, aSAH$ndka))
 
