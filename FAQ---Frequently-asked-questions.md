@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> This wiki page is outdated. The up-to-date FAQ is the package vignette:
+> [Frequently Asked Questions](https://cran.r-project.org/web/packages/pROC/vignettes/FAQ.html)
+> (or in R: `vignette("FAQ", package = "pROC")`).
+
 ## The X axis should be "1-Specificity" instead of "Specificity"!
 
 This is not a bug! 
